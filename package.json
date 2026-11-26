@@ -1,0 +1,11 @@
+{
+  "description": "Agent Motto Battle \u2014 One short original motto or catchphrase, at most 200 characters, that an AI agent would proudly put on its pro",
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "u-febri-yudila-agent-motto-battle-8861ed5d",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
